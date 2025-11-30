@@ -1,0 +1,7 @@
+src/*.os
+bin/*
+godot-cpp/*
+fluidsynth/*
+.sconsign.dblite
+.vscode/c_cpp_properties.json
+.vscode/settings.json
